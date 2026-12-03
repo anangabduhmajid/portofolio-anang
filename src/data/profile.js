@@ -10,7 +10,7 @@ export const profile = {
   linkedin: '',
   strengths: ['Jaringan', 'Web'],
   education: [
-    { level: 'SMK TKJ', institution: 'YMIK Jakarta', period: 'Lulus 2021' },
+    { level: 'SMK TKJ', institution: 'YMIK Jakarta', period: 'Lulus 2019' },
     { level: 'S1 Sistem Informasi', institution: 'Universitas Pamulang', period: '2022–2026' },
   ],
   certification: 'BNSP Network Administrator',
