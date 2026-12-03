@@ -1,0 +1,7 @@
+export const labs = [
+  { type: 'VIRTUAL LAB', title: 'VMware Network & Server Simulation', text: 'Simulasi jaringan dan server dengan VMware Workstation: konfigurasi TCP/IP, DHCP, DNS, Active Directory Domain Services (AD DS), Group Policy, dan pengujian konektivitas antar perangkat virtual.', tags: ['VMware Workstation', 'TCP/IP', 'DHCP', 'DNS', 'AD DS', 'Group Policy'] },
+  { type: 'MOBILE DEVELOPMENT', title: 'Mobile Application Development', text: 'Aplikasi mobile sebagai tugas kuliah, dari perancangan alur, antarmuka, implementasi fitur, hingga pengujian fungsi.', tags: ['Mobile App', 'UI Flow', 'Functional Testing'] },
+  { type: 'FINAL RESEARCH', title: 'Evaluasi Sistem Malika dengan ISO/IEC 25010', text: 'Penelitian skripsi untuk mengevaluasi kualitas Sistem Informasi Manajemen Santri dan Pengajar berdasarkan Functional Suitability, Performance Efficiency, Usability, dan Security.', tags: ['ISO/IEC 25010', 'Software Quality', 'Research'] },
+  { type: 'SYSTEM ANALYSIS', title: 'UML & System Documentation', text: 'Analisis kebutuhan dan dokumentasi perancangan dengan UML (use case, activity, class, sequence diagram) serta rancangan alur proses.', tags: ['UML', 'System Analysis', 'Documentation'] },
+  { type: 'TECHNICAL WRITING', title: 'Artikel, NNC & Jurnal', text: 'Karya tulis akademik dengan studi literatur, penyusunan struktur tulisan, analisis, dan dokumentasi sumber.', tags: ['Academic Writing', 'Literature Review', 'Technical Documentation'] },
+]

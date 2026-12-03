@@ -1,0 +1,2 @@
+import { experience } from '../data/experience.js'
+export function experienceSection() { return `<section id="experience" class="section wrap" aria-labelledby="experience-title" data-reveal><p class="section-number">PENGALAMAN PROFESIONAL</p><h2 id="experience-title">Pengalaman yang membentuk.</h2><div class="timeline">${experience.map((item) => `<article><p class="timeline-period">${item.period}</p><h3>${item.role} <span>· ${item.place}</span></h3><p>${item.text}</p></article>`).join('')}</div></section>` }

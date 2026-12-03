@@ -1,0 +1,20 @@
+export const profile = {
+  name: 'Anang Abduh Majid',
+  status: 'Fresh Graduate S1 Sistem Informasi Universitas Pamulang',
+  ipk: '3,68',
+  whatsapp: '6289533180810',
+  email: 'anangabduhmajid@gmail.com',
+  location: 'Srengseng, Kembangan, Jakarta Barat',
+  instagram: 'https://instagram.com/teman_langit31',
+  github: '',
+  linkedin: '',
+  strengths: ['Jaringan', 'Web'],
+  education: [
+    { level: 'SMK TKJ', institution: 'YMIK Jakarta', period: 'Lulus 2021' },
+    { level: 'S1 Sistem Informasi', institution: 'Universitas Pamulang', period: '2022–2026' },
+  ],
+  certification: 'BNSP Network Administrator',
+  certificationYear: '2026',
+  languages: ['Indonesia aktif', 'Inggris untuk membaca dokumentasi teknis'],
+  targetRoles: ['IT Support', 'Network Operation Center', 'Network Administrator', 'IT Monitoring', 'QA Tester', 'Web Developer'],
+}
